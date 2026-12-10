@@ -1,5 +1,5 @@
-/* Study Master 5.1.0 — increment VERSION on every release. */
-const VERSION='study-master-5.1.0';
+/* Study Master 6.1.0 — increment VERSION on every release. */
+const VERSION='study-master-6.1.0';
 const SCOPE=new URL(self.registration.scope);
 const ASSETS=['index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
 const URLS=ASSETS.map(p=>new URL(p,SCOPE).href);
